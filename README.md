@@ -16,12 +16,11 @@ python -m pip install -r requirements.txt
 
 The `.venv` directory is local and is not tracked by Git. Dependencies are listed in `requirements.txt`.
 
-### Convert a file
+### Convert EquatePlus files
 
-1. Copy the CSV file downloaded from EquatePlus to `./transfer_computershare_equateplus`.
-2. Rename the file to `Transfer YYYY-MM-DD Equateplus.csv`, using the transfer date for `YYYY-MM-DD`.
-3. In `convert.py`, set `DATESTAMP` to the same date.
-4. Open a command prompt in the repository directory, activate the environment, and run:
+1. Copy the CSV files downloaded from EquatePlus to `./transfer_computershare_equateplus`.
+2. Name each file `Transfer YYYY-MM-DD Equateplus.csv`, using the transfer date for `YYYY-MM-DD`.
+3. Open a command prompt in the repository directory, activate the environment, and run:
 
 ```bat
 .venv\Scripts\activate.bat
@@ -29,7 +28,7 @@ cd transfer_computershare_equateplus
 python convert.py
 ```
 
-The script creates `Transfer YYYY-MM-DD Captrader.csv` in the `transfer_computershare_equateplus` directory.
+The script converts every matching input file in the `transfer_computershare_equateplus` directory and creates a corresponding `Transfer YYYY-MM-DD Captrader.csv` there. Existing output files with the same names are overwritten.
 
 ## Create a VVV staking report
 
